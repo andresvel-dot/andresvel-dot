@@ -34,10 +34,6 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=andresvel-dot&bg_color=0a1a4a&color=bfe0ff&line=3fa9ff&point=ffffff&area=true&area_color=2d8cff&title_color=3fa9ff&hide_border=true&radius=12" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/andresvel-dot/andresvel-dot/output/snake.svg" width="100%" />
 </p>
 
