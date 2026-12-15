@@ -2,37 +2,54 @@
   <img src="banner.svg" alt="Andrés Vélez" width="100%">
 </p>
 
-Estudiante de desarrollo de software. Me interesa construir aplicaciones web y backend con Java y Spring Boot.
+<p align="center">
+  Estudiante de desarrollo de software. Construyo aplicaciones web y backend con Java y Spring Boot, y trabajo en equipo con pull requests, ramas y revisión de código.
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-andresvel--dot-181717?style=flat&logo=github&logoColor=white)](https://github.com/andresvel-dot)
+<p align="center">
+  <a href="https://github.com/andresvel-dot"><img src="https://img.shields.io/badge/GitHub-andresvel--dot-0a1a4a?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 ## Tecnologías y herramientas
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-0a1a4a?style=for-the-badge&logo=openjdk&logoColor=3fa9ff" />
+  <img src="https://img.shields.io/badge/Spring_Boot-0a1a4a?style=for-the-badge&logo=springboot&logoColor=3fa9ff" />
+  <img src="https://img.shields.io/badge/JavaScript-0a1a4a?style=for-the-badge&logo=javascript&logoColor=3fa9ff" />
+  <img src="https://img.shields.io/badge/HTML5-0a1a4a?style=for-the-badge&logo=html5&logoColor=3fa9ff" />
+  <img src="https://img.shields.io/badge/SQL-0a1a4a?style=for-the-badge&logo=postgresql&logoColor=3fa9ff" />
+  <img src="https://img.shields.io/badge/Git-0a1a4a?style=for-the-badge&logo=git&logoColor=3fa9ff" />
+  <img src="https://img.shields.io/badge/GitHub-0a1a4a?style=for-the-badge&logo=github&logoColor=3fa9ff" />
+</p>
 
 ## Mi actividad en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=andresvel-dot&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andresvel-dot&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=andresvel-dot&show_icons=true&hide_border=false&border_radius=12&bg_color=0a1a4a&title_color=3fa9ff&text_color=bfe0ff&icon_color=00d4ff&border_color=1e4fb0" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andresvel-dot&layout=donut&border_radius=12&bg_color=0a1a4a&title_color=3fa9ff&text_color=bfe0ff&border_color=1e4fb0" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=andresvel-dot&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=andresvel-dot&background=0a1a4a&border=1e4fb0&ring=3fa9ff&fire=00d4ff&currStreakNum=ffffff&currStreakLabel=3fa9ff&sideNums=bfe0ff&sideLabels=7f9ccf&dates=7f9ccf&stroke=1e4fb0&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andresvel-dot&theme=react-dark&hide_border=true" width="100%" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=andresvel-dot&bg_color=0a1a4a&color=bfe0ff&line=3fa9ff&point=ffffff&area=true&area_color=2d8cff&title_color=3fa9ff&hide_border=true&radius=12" />
 </p>
 
 ## Proyectos destacados
 
-[![momento-2](https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=momento-2&theme=tokyonight&hide_border=true)](https://github.com/andresvel-dot/momento-2)
-[![actividad-en-clase](https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=actividad-en-clase&theme=tokyonight&hide_border=true)](https://github.com/andresvel-dot/actividad-en-clase)
-[![condicionales-y-mas-javaScript](https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=condicionales-y-mas-javaScript&theme=tokyonight&hide_border=true)](https://github.com/andresvel-dot/condicionales-y-mas-javaScript)
+<p align="center">
+  <a href="https://github.com/andresvel-dot/NutreAPP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=NutreAPP&border_radius=12&bg_color=0a1a4a&title_color=3fa9ff&text_color=bfe0ff&icon_color=00d4ff&border_color=1e4fb0" /></a>
+  <a href="https://github.com/andresvel-dot/Proyecto-web-sazon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=Proyecto-web-sazon&border_radius=12&bg_color=0a1a4a&title_color=3fa9ff&text_color=bfe0ff&icon_color=00d4ff&border_color=1e4fb0" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/andresvel-dot/ExamenSPNutresa"><img src="https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=ExamenSPNutresa&border_radius=12&bg_color=0a1a4a&title_color=3fa9ff&text_color=bfe0ff&icon_color=00d4ff&border_color=1e4fb0" /></a>
+  <a href="https://github.com/andresvel-dot/momento-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=andresvel-dot&repo=momento-2&border_radius=12&bg_color=0a1a4a&title_color=3fa9ff&text_color=bfe0ff&icon_color=00d4ff&border_color=1e4fb0" /></a>
+</p>
+
+## Cómo trabajo
+
+- Pull requests y trabajo en equipo en proyectos como **Sazón** y **NutreAPP**.
+- Repositorios con ramas, forks y revisión de código.
+- Backend en **Java + Spring Boot**, y frontend con **HTML y JavaScript**.
