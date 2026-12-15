@@ -33,7 +33,7 @@
   <rect width="1000" height="300" rx="18" fill="url(#dots)"/>
   <rect x="1" y="1" width="998" height="298" rx="17" fill="none" stroke="#2d8cff" stroke-opacity="0.35"/>
 
-  <text x="70" y="70" fill="#7f9ccf" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold">github.com/tu-usuario</text>
+  <text x="70" y="70" fill="#7f9ccf" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold">github.com/andresvel-dot</text>
 
   <text x="68" y="162" fill="url(#name)" filter="url(#glow)" font-family="'Segoe UI Black','Segoe UI',Arial Black,Arial,sans-serif" font-size="92" font-weight="900" letter-spacing="-2">Andrés Vélez</text>
 
